@@ -1,0 +1,9 @@
+{
+  "name": "my-portfolio-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  }
+}
