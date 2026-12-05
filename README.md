@@ -87,6 +87,8 @@ backend in one terminal:
 npm run server
 ```
 
+Alternatively, from the `backend` folder, run `npm run dev` or `npm run server`.
+
 Start Vite in the other:
 
 ```powershell
