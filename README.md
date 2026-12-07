@@ -161,3 +161,5 @@ npm run server
 The production frontend host must proxy `/api` requests to the running backend,
 and the backend must use a reachable MongoDB URI (not `localhost` unless both
 services run on the same machine).
+
+# home
